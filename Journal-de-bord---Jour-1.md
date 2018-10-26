@@ -5,6 +5,7 @@
 ## Prévu
 - l'édition des liens / catégories
 - Gestion utilisateur
+- mettre les liens dans les catégories
 
 ## Problème
 - Manque de temps pour tout faire
